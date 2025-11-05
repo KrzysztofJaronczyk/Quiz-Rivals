@@ -1,0 +1,151 @@
+{
+	"appName": "Quiz Rivals",
+	"tagline": "Sprawdź swoją wiedzę",
+	"welcome": "Witaj w Quiz Rivals!",
+	"subtitle": "Przetestuj swoją wiedzę w wielu kategoriach",
+
+	"buttons": {
+		"startQuiz": "Rozpocznij Quiz",
+		"playNow": "Graj Teraz",
+		"continue": "Kontynuuj",
+		"nextQuestion": "Następne Pytanie",
+		"finishQuiz": "Zakończ Quiz",
+		"playAgain": "Zagraj Ponownie",
+		"backToHome": "Powrót do Menu",
+		"viewResults": "Zobacz Wyniki",
+		"createQuiz": "Stwórz Quiz",
+		"leaderboard": "Ranking",
+		"profile": "Mój Profil",
+		"settings": "Ustawienia"
+	},
+
+	"landing": {
+		"heroTitle": "Gotowy na Test Wiedzy?",
+		"heroSubtitle": "Dołącz do tysięcy graczy w ostatecznym wyzwaniu quizowym",
+		"featuresTitle": "Dlaczego Quiz Rivals?",
+		"feature1Title": "Wiele Kategorii",
+		"feature1Desc": "Wybierz spośród nauki, historii, filmów, gier i więcej",
+		"feature2Title": "Wyzwania Czasowe",
+		"feature2Desc": "Ścigaj się z czasem aby zdobyć bonusowe punkty",
+		"feature3Title": "Globalne Rankingi",
+		"feature3Desc": "Rywalizuj z graczami z całego świata",
+		"feature4Title": "Twórz Własne",
+		"feature4Desc": "Projektuj własne quizy i udostępniaj znajomym",
+		"quickPlayTitle": "Szybka Gra",
+		"quickPlaySubtitle": "Przejdź od razu do losowego quizu"
+	},
+
+	"quiz": {
+		"question": "Pytanie {{current}} z {{total}}",
+		"timeRemaining": "Pozostały czas",
+		"seconds": "sekund",
+		"selectAnswer": "Wybierz odpowiedź",
+		"correctAnswer": "Dobrze!",
+		"wrongAnswer": "Źle!",
+		"timeUp": "Koniec czasu!",
+		"loading": "Ładowanie quizu...",
+		"noQuestions": "Brak dostępnych pytań",
+		"pausedTitle": "Quiz Wstrzymany",
+		"pausedMessage": "Nie spiesz się, wznów gdy będziesz gotowy",
+		"resumeButton": "Wznów Quiz"
+	},
+
+	"results": {
+		"title": "Quiz Ukończony!",
+		"yourScore": "Twój Wynik",
+		"accuracy": "Celność",
+		"timeSpent": "Czas Gry",
+		"correctAnswers": "Poprawne Odpowiedzi",
+		"wrongAnswers": "Błędne Odpowiedzi",
+		"points": "{{points}} punktów",
+		"percentAccuracy": "{{percent}}%",
+		"timeFormat": "{{minutes}}m {{seconds}}s",
+		"answersFormat": "{{correct}}/{{total}}",
+		"performanceTitle": "Wydajność",
+		"excellent": "Wybitnie! 🏆",
+		"great": "Świetna robota! 🎉",
+		"good": "Dobry wysiłek! 👍",
+		"keepPracticing": "Ćwicz dalej! 💪",
+		"shareScore": "Udostępnij Wynik",
+		"reviewAnswers": "Przejrzyj Odpowiedzi"
+	},
+
+	"categories": {
+		"title": "Wybierz Kategorię",
+		"science": "Nauka",
+		"history": "Historia",
+		"movies": "Filmy i TV",
+		"games": "Gry Wideo",
+		"sports": "Sport",
+		"geography": "Geografia",
+		"music": "Muzyka",
+		"general": "Wiedza Ogólna",
+		"all": "Wszystkie Kategorie"
+	},
+
+	"difficulty": {
+		"easy": "Łatwy",
+		"medium": "Średni",
+		"hard": "Trudny",
+		"expert": "Ekspert"
+	},
+
+	"leaderboard": {
+		"title": "Ranking",
+		"global": "Globalny",
+		"friends": "Znajomi",
+		"thisWeek": "Ten Tydzień",
+		"allTime": "Cały Czas",
+		"rank": "Miejsce",
+		"player": "Gracz",
+		"score": "Wynik",
+		"games": "Gry",
+		"accuracy": "Celność",
+		"noData": "Brak danych rankingu"
+	},
+
+	"profile": {
+		"title": "Profil",
+		"stats": "Statystyki",
+		"achievements": "Osiągnięcia",
+		"createdQuizzes": "Moje Quizy",
+		"level": "Poziom {{level}}",
+		"totalPoints": "Całkowite Punkty",
+		"gamesPlayed": "Rozegrane Gry",
+		"averageScore": "Średni Wynik",
+		"favoriteCategory": "Ulubiona Kategoria",
+		"editProfile": "Edytuj Profil",
+		"logout": "Wyloguj"
+	},
+
+	"settings": {
+		"title": "Ustawienia",
+		"language": "Język",
+		"theme": "Motyw",
+		"sound": "Dźwięk",
+		"notifications": "Powiadomienia",
+		"darkMode": "Tryb Ciemny",
+		"lightMode": "Tryb Jasny",
+		"systemMode": "Systemowy",
+		"about": "O aplikacji",
+		"version": "Wersja",
+		"privacyPolicy": "Polityka Prywatności",
+		"termsOfService": "Warunki Usługi"
+	},
+
+	"languages": {
+		"en": "English",
+		"pl": "Polski",
+		"es": "Español",
+		"de": "Deutsch",
+		"fr": "Français"
+	},
+
+	"common": {
+		"loading": "Ładowanie...",
+		"save": "Zapisz",
+		"cancel": "Anuluj",
+		"close": "Zamknij",
+		"comingSoon": "Wkrótce"
+	}
+}

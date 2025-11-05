@@ -1,0 +1,204 @@
+{
+	"appName": "Quiz Rivals",
+	"tagline": "Challenge Your Mind",
+	"welcome": "Welcome to Quiz Rivals!",
+	"subtitle": "Test your knowledge across multiple categories",
+
+	"buttons": {
+		"startQuiz": "Start Quiz",
+		"playNow": "Play Now",
+		"continue": "Continue",
+		"nextQuestion": "Next Question",
+		"finishQuiz": "Finish Quiz",
+		"playAgain": "Play Again",
+		"backToHome": "Back to Home",
+		"viewResults": "View Results",
+		"createQuiz": "Create Quiz",
+		"leaderboard": "Leaderboard",
+		"profile": "My Profile",
+		"settings": "Settings"
+	},
+
+	"landing": {
+		"heroTitle": "Ready to Test Your Knowledge?",
+		"heroSubtitle": "Join thousands of players in the ultimate quiz challenge",
+		"featuresTitle": "Why Quiz Rivals?",
+		"feature1Title": "Multiple Categories",
+		"feature1Desc": "Choose from science, history, movies, games and more",
+		"feature2Title": "Timed Challenges",
+		"feature2Desc": "Race against the clock to earn bonus points",
+		"feature3Title": "Global Rankings",
+		"feature3Desc": "Compete with players worldwide",
+		"feature4Title": "Create Your Own",
+		"feature4Desc": "Design custom quizzes and share with friends",
+		"quickPlayTitle": "Quick Play",
+		"quickPlaySubtitle": "Jump right into a random quiz"
+	},
+
+	"quiz": {
+		"question": "Question {{current}} of {{total}}",
+		"timeRemaining": "Time remaining",
+		"seconds": "seconds",
+		"selectAnswer": "Select your answer",
+		"correctAnswer": "Correct!",
+		"wrongAnswer": "Wrong!",
+		"timeUp": "Time's up!",
+		"loading": "Loading quiz...",
+		"noQuestions": "No questions available",
+		"pausedTitle": "Quiz Paused",
+		"pausedMessage": "Take your time, resume when ready",
+		"resumeButton": "Resume Quiz"
+	},
+
+	"results": {
+		"title": "Quiz Complete!",
+		"yourScore": "Your Score",
+		"accuracy": "Accuracy",
+		"timeSpent": "Time Spent",
+		"correctAnswers": "Correct Answers",
+		"wrongAnswers": "Wrong Answers",
+		"points": "{{points}} points",
+		"percentAccuracy": "{{percent}}%",
+		"timeFormat": "{{minutes}}m {{seconds}}s",
+		"answersFormat": "{{correct}}/{{total}}",
+		"performanceTitle": "Performance",
+		"excellent": "Excellent! 🏆",
+		"great": "Great job! 🎉",
+		"good": "Good effort! 👍",
+		"keepPracticing": "Keep practicing! 💪",
+		"shareScore": "Share Your Score",
+		"reviewAnswers": "Review Answers"
+	},
+
+	"categories": {
+		"title": "Choose a Category",
+		"science": "Science",
+		"history": "History",
+		"movies": "Movies & TV",
+		"games": "Video Games",
+		"sports": "Sports",
+		"geography": "Geography",
+		"music": "Music",
+		"general": "General Knowledge",
+		"all": "All Categories"
+	},
+
+	"difficulty": {
+		"easy": "Easy",
+		"medium": "Medium",
+		"hard": "Hard",
+		"expert": "Expert"
+	},
+
+	"leaderboard": {
+		"title": "Leaderboard",
+		"global": "Global",
+		"friends": "Friends",
+		"thisWeek": "This Week",
+		"allTime": "All Time",
+		"rank": "Rank",
+		"player": "Player",
+		"score": "Score",
+		"games": "Games",
+		"accuracy": "Accuracy",
+		"noData": "No leaderboard data available"
+	},
+
+	"profile": {
+		"title": "Profile",
+		"stats": "Statistics",
+		"achievements": "Achievements",
+		"createdQuizzes": "My Quizzes",
+		"level": "Level {{level}}",
+		"totalPoints": "Total Points",
+		"gamesPlayed": "Games Played",
+		"averageScore": "Average Score",
+		"favoriteCategory": "Favorite Category",
+		"editProfile": "Edit Profile",
+		"logout": "Logout"
+	},
+
+	"createQuiz": {
+		"title": "Create New Quiz",
+		"quizTitle": "Quiz Title",
+		"description": "Description",
+		"category": "Category",
+		"difficulty": "Difficulty",
+		"addQuestion": "Add Question",
+		"questionText": "Question",
+		"answer": "Answer {{number}}",
+		"correctAnswer": "Correct answer",
+		"timeLimit": "Time Limit (seconds)",
+		"points": "Points",
+		"saveQuiz": "Save Quiz",
+		"cancel": "Cancel",
+		"publishing": "Publishing...",
+		"minQuestions": "Add at least 5 questions",
+		"maxQuestions": "Maximum 50 questions"
+	},
+
+	"errors": {
+		"generic": "Something went wrong. Please try again.",
+		"network": "Network error. Check your connection.",
+		"loadQuiz": "Failed to load quiz",
+		"saveQuiz": "Failed to save quiz",
+		"loadLeaderboard": "Failed to load leaderboard",
+		"submitScore": "Failed to submit score",
+		"notFound": "Quiz not found",
+		"unauthorized": "Please log in to continue"
+	},
+
+	"common": {
+		"loading": "Loading...",
+		"retry": "Retry",
+		"close": "Close",
+		"save": "Save",
+		"cancel": "Cancel",
+		"delete": "Delete",
+		"edit": "Edit",
+		"share": "Share",
+		"search": "Search",
+		"filter": "Filter",
+		"sort": "Sort",
+		"comingSoon": "Coming Soon",
+		"new": "New"
+	},
+
+	"achievements": {
+		"firstQuiz": "First Steps",
+		"firstQuizDesc": "Complete your first quiz",
+		"perfectScore": "Perfectionist",
+		"perfectScoreDesc": "Get 100% in a quiz",
+		"speedDemon": "Speed Demon",
+		"speedDemonDesc": "Complete a quiz in under 2 minutes",
+		"categoryMaster": "Category Master",
+		"categoryMasterDesc": "Win 10 quizzes in the same category",
+		"quizCreator": "Quiz Creator",
+		"quizCreatorDesc": "Create your first quiz",
+		"socialButterfly": "Social Butterfly",
+		"socialButterflyDesc": "Share 5 quiz results"
+	},
+
+	"settings": {
+		"title": "Settings",
+		"language": "Language",
+		"theme": "Theme",
+		"sound": "Sound",
+		"notifications": "Notifications",
+		"darkMode": "Dark Mode",
+		"lightMode": "Light Mode",
+		"systemMode": "System",
+		"about": "About",
+		"version": "Version",
+		"privacyPolicy": "Privacy Policy",
+		"termsOfService": "Terms of Service"
+	},
+
+	"languages": {
+		"en": "English",
+		"pl": "Polski",
+		"es": "Español",
+		"de": "Deutsch",
+		"fr": "Français"
+	}
+}

@@ -1,0 +1,59 @@
+{
+	"appName": "Quiz Rivals",
+	"tagline": "Fordere deinen Geist heraus",
+	"welcome": "Willkommen bei Quiz Rivals!",
+
+	"buttons": {
+		"startQuiz": "Quiz Starten",
+		"playNow": "Jetzt Spielen",
+		"settings": "Einstellungen",
+		"profile": "Mein Profil",
+		"leaderboard": "Bestenliste",
+		"createQuiz": "Quiz Erstellen"
+	},
+
+	"landing": {
+		"heroTitle": "Bereit, dein Wissen zu testen?",
+		"heroSubtitle": "Schließe dich Tausenden von Spielern in der ultimativen Quiz-Herausforderung an",
+		"featuresTitle": "Warum Quiz Rivals?",
+		"feature1Title": "Mehrere Kategorien",
+		"feature1Desc": "Wähle aus Wissenschaft, Geschichte, Filmen, Spielen und mehr",
+		"feature2Title": "Zeitliche Herausforderungen",
+		"feature2Desc": "Wettlauf gegen die Zeit für Bonuspunkte",
+		"feature3Title": "Globale Rankings",
+		"feature3Desc": "Konkurriere mit Spielern weltweit",
+		"feature4Title": "Erstelle Deine Eigenen",
+		"feature4Desc": "Entwerfe eigene Quizze und teile sie mit Freunden"
+	},
+
+	"settings": {
+		"title": "Einstellungen",
+		"language": "Sprache",
+		"theme": "Design",
+		"sound": "Ton",
+		"notifications": "Benachrichtigungen",
+		"darkMode": "Dunkler Modus",
+		"lightMode": "Heller Modus",
+		"systemMode": "System",
+		"about": "Über",
+		"version": "Version",
+		"privacyPolicy": "Datenschutzrichtlinie",
+		"termsOfService": "Nutzungsbedingungen"
+	},
+
+	"languages": {
+		"en": "English",
+		"pl": "Polski",
+		"es": "Español",
+		"de": "Deutsch",
+		"fr": "Français"
+	},
+
+	"common": {
+		"loading": "Wird geladen...",
+		"save": "Speichern",
+		"cancel": "Abbrechen",
+		"close": "Schließen",
+		"comingSoon": "Demnächst"
+	}
+}
